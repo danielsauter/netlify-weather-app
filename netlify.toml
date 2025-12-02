@@ -1,0 +1,19 @@
+# Netlify Configuration File
+# This tells Netlify how to build and deploy your site
+
+[build]
+  # If you have a build process (webpack, vite, etc.), specify it here
+  # For simple HTML/JS projects, you can leave this blank
+  command = ""
+
+  # The directory containing your frontend files
+  publish = "."
+
+# Serverless functions configuration
+[functions]
+  # Directory containing your functions
+  directory = "netlify/functions"
+
+# Optional: Set environment (useful for debugging)
+[context.production.environment]
+  NODE_ENV = "production"
